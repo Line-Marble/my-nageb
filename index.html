@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#0D47A1">
+    <meta name="theme-color" content="#4E342E">
 
-    <!-- ========== Google Tag (جديد) ========== -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16697812140"></script>
+    <!-- ========== Google tag (gtag.js) - AW-18436843582 ========== -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18436843582"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', 'AW-16697812140');
+      gtag('config', 'AW-18436843582');
     </script>
 
-    <!-- Event snippet for فرقان conversion page -->
+    <!-- Event snippet for احمد نجيب conversion page -->
     <script>
     function gtag_report_conversion(url) {
       var callback = function () {
@@ -23,13 +23,13 @@
         }
       };
       gtag('event', 'conversion', {
-          'send_to': 'AW-16697812140/XaePCOPptsIdEKzJkZo-',
+          'send_to': 'AW-18436843582/F0AmCN6S2sMdEL7Qr9dE',
           'event_callback': callback
       });
       return false;
     }
     </script>
-    <!-- ========== نهاية أكواد التتبع الجديدة ========== -->
+    <!-- ========== نهاية أكواد التتبع ========== -->
 
     <!-- SEO Meta Tags - محدثة لبيانات الرخام -->
     <title>معلم رخام الكويت 98849495 | تركيب رخام - درايش رخام - شراشيب رخام - عتب رخام - أرضيات رخام - مغاسل رخام</title>
@@ -1206,10 +1206,11 @@
             var telUrl = 'tel:' + cleanNumber;
             if (typeof gtag_report_conversion === 'function') {
                 gtag_report_conversion(telUrl);
+            } else {
+                setTimeout(function() {
+                    window.location.href = telUrl;
+                }, 150);
             }
-            setTimeout(function() {
-                window.location.href = telUrl;
-            }, 150);
             return false;
         }
 
@@ -1217,10 +1218,11 @@
         function trackWhatsAppClick(url) {
             if (typeof gtag_report_conversion === 'function') {
                 gtag_report_conversion(url);
+            } else {
+                setTimeout(function() {
+                    window.open(url, '_blank');
+                }, 150);
             }
-            setTimeout(function() {
-                window.open(url, '_blank');
-            }, 150);
             return false;
         }
 
